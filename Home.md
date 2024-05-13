@@ -10,4 +10,5 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse scelerisque
 ## Table of Contents
 1. [Use Case Diagram](/UML%20&%20Requirements.md)
 2. [Usecase Template](/Usecase%20Templates.md)
-3. [Critical Path](/TBU)
+3. [Requirements](/TBU)
+4. [Critical Path](/TBU)
