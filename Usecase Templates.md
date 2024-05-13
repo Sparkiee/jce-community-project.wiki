@@ -1,0 +1,192 @@
+## Login to CRM
+<table>
+    <tr>
+      <th>Name</th>
+      <td>
+        Login to CRM
+      </td>
+    </tr>
+    <tr>
+      <th>Brief Description</th>
+      <td>
+        This use case outlines the procedure that allows users to access the CRM system by entering their credentials and authenticating themselves.
+    </td>
+    </tr>
+    <tr>
+      <th>Actors</th>
+      <td>
+        Users (Member, Department Head, Chairman)
+      </td>
+    </tr>
+    <tr>
+      <th>Preconditions</th>
+      <td>
+        1. The user must have an existing account with credentials set up in the CRM system<br />
+        2. The CRM system is operational and accessible.
+      </td>
+    </tr>
+    <tr>
+      <th>Basic Flow</th>
+      <td>
+        1. The user enters their username and password into the designated fields.<br />
+        2. The system validates the credentials against the user database.<br />
+        3. The user is redirected to the homepage or dashboard of the CRM system.<br />
+      </td>
+    </tr>
+    <tr>
+      <th>Alternate Flow</th>
+      <td>
+        <ul>
+        <li> If the user enters incorrect login credentials: </li>
+        <ul>
+        <li> The system displays an error message indicating that the username or password is incorrect.</li>
+        <li> The user is prompted to re-enter the login credentials.</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <th>Exception Flow</th>
+      <td>
+        <ul>
+        <li>If the user forgets their password:</li>
+        <ul>
+        <li> The user clicks on the "Forgot Password" button</li>
+        <li> The user is prompted to enter their email address or username to verify their identity</li>
+        <li> The system sends a password reset link to the user's registered email address</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <th>Post Conditions</th>
+      <td>
+        The user has gained access to the CRM system and can use its features according to their privileges
+      </td>
+    </tr>
+</table>
+
+## Manage Users
+<table>
+    <tr>
+      <th>Name</th>
+      <td>
+        Manage Users
+      </td>
+    </tr>
+    <tr>
+      <th>Brief Description</th>
+      <td>
+        This use case involves managing user accounts within the CRM system, encompassing the creation of new user accounts, deletion of existing accounts, and updating the privileges of current users.
+    </td>
+    </tr>
+    <tr>
+      <th>Actors</th>
+      <td>
+        Chairman, Managers/Heads of Department
+      </td>
+    </tr>
+    <tr>
+      <th>Preconditions</th>
+      <td>
+        The actor must be logged into the system with the necessary privileges to manage (add, remove, or update) user accounts
+      </td>
+    </tr>
+    <tr>
+      <th>Basic Flow</th>
+      <td>
+      <ol>
+        <li> Access User Management: The privileged user accesses the user management section of the CRM system.</li>
+        <li> Select Action: The system presents options to either add a new user, delete an existing user, or update the privileges of an existing user.</li>
+        <li> Perform Action:</li>
+        <ul>
+            <li> For Adding a User:</li>
+            <ol>
+                <li>Enter details for the new user, such as name, email, role, and initial password.
+                <li>Submit the form to create a new account.
+                <li>The system validates information and checks for conflicts.
+                <li>Upon successful validation, the system creates a new account.
+                <li>Confirmation is sent to the privileged user.
+            </ol>
+            <li> For Deleting a User:</li>
+            <ol>
+                <li>Select the user to be deleted from a list or search option.</li>
+                <li>Confirm the deletion.</li>
+                <li>The system deletes the user account.</li>
+                <li>Confirmation is sent to the privileged user.</li>
+            </ol>
+            <li> For Updating User Privileges:</li>
+            <ol>
+                <li>Select the user whose privileges need updating from a list or search option.</li>
+                <li>Update the role or privileges as required.</li>
+                <li>Submit the changes.</li>
+                <li>The system updates the user account details.</li>
+                <li>Confirmation is sent to the privileged user.</li>
+            </ol>
+        </ul>
+        </ol>
+      </td>
+    </tr>
+    <tr>
+      <th>Alternate Flow</th>
+      <td>
+        If a conflict arises (e.g., ID already exists during addition) or required information is missing or invalid, the system will display an appropriate error message and prompt the user to correct the input
+      </td>
+    </tr>
+    <tr>
+      <th>Post Conditions</th>
+      <td>
+        The user account within the CRM system has been successfully managed according to the chosen action
+      </td>
+    </tr>
+</table>
+
+## 
+<table>
+    <tr>
+      <th>Name</th>
+      <td>
+        -
+      </td>
+    </tr>
+    <tr>
+      <th>Brief Description</th>
+      <td>
+        -
+    </td>
+    </tr>
+    <tr>
+      <th>Actors</th>
+      <td>
+        -
+      </td>
+    </tr>
+    <tr>
+      <th>Preconditions</th>
+      <td>
+        -
+      </td>
+    </tr>
+    <tr>
+      <th>Basic Flow</th>
+      <td>
+        -
+      </td>
+    </tr>
+    <tr>
+      <th>Alternate Flow</th>
+      <td>
+        -
+      </td>
+    </tr>
+    <tr>
+      <th>Exception Flow</th>
+      <td>
+        -
+      </td>
+    </tr>
+    <tr>
+      <th>Post Conditions</th>
+      <td>
+        -
+      </td>
+    </tr>
+</table>
