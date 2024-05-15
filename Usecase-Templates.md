@@ -139,54 +139,63 @@
     </tr>
 </table>
 
-## 
+## Contact User
 <table>
     <tr>
       <th>Name</th>
       <td>
-        -
+        Contact User
       </td>
     </tr>
     <tr>
       <th>Brief Description</th>
       <td>
-        -
+        This use case details how users of the CRM system can contact one another within the system.
     </td>
     </tr>
     <tr>
       <th>Actors</th>
       <td>
-        -
+        Department Head, Chairman, User
       </td>
     </tr>
     <tr>
       <th>Preconditions</th>
       <td>
-        -
+        <ul>
+          <li>The user initiating contact is logged into the CRM system.</li>
+          <li>The user to be contacted has an account in the CRM system.</li>
+        </ul>
       </td>
     </tr>
     <tr>
       <th>Basic Flow</th>
       <td>
-        -
+        <ol>
+          <li>The user navigates to the internal communication section or user directory within the CRM system.</li>
+          <li>The user selects the 'Contact User' option or locates the user they wish to contact.</li>
+          <li>The system presents an interface to compose a message or choose a method of communication (e.g., email, internal messaging, etc.)</li>
+          <li>The recipient user receives a notification that a new message has arrived.</li>
+          <li>The communication is logged by the system for record-keeping and auditing purposes.</li>
+        </ol>
       </td>
     </tr>
     <tr>
       <th>Alternate Flow</th>
       <td>
-        -
+        If the recipient user is not found in the directory: The system notifies the sender that the user could not be found.
       </td>
     </tr>
     <tr>
       <th>Exception Flow</th>
       <td>
-        -
+        If there is an issue with the messaging system (e.g., server error, network issue), the system notifies the sender that the message could not be sent.
       </td>
     </tr>
     <tr>
       <th>Post Conditions</th>
       <td>
-        -
+        The message has been sent to the recipient user, and the sender is informed of the successful delivery.
       </td>
     </tr>
 </table>
@@ -225,7 +234,7 @@
         <td>
             1. The actor accesses the task management section of the system.<br />
             2. The system presents options to either create a new task or assign a task to a team member.<br />
-            <li>3. Perform Action:</li>
+            3. Perform Action:<br />
             <ul>
                 <li>For Creating a Task:</li>
                 <ol>
@@ -242,8 +251,8 @@
                     <li>The system updates the task with the assigned team member's details.</li>
                     <li>Confirmation is sent to the actor and assigned team member.</li>
                 </ol>
-                4. The system displays the search results to the user.<br />
             </ul>
+                4. The system displays the search results to the user.<br />
             </ol>
         </td>
     </tr>
