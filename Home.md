@@ -38,7 +38,7 @@ They rely on the CRM system to carry out their duties and tasks within the stude
 - [Yosef Matatov](/JoeMat18)
 
 ## Table of Contents
-1. [Usecase Diagram](UML.md)
-2. [Usecase Template](Usecase%20Templates.md)
-3. [Requirements](Requirements.md)
-4. [Critical Path](Critical%20Path.md)
+1. [Usecase Diagram](https://github.com/Sparkiee/your_project/wiki/UML)
+2. [Usecase Template](https://github.com/Sparkiee/your_project/wiki/Usecase%20Templates)
+3. [Requirements](https://github.com/Sparkiee/your_project/wiki/Requirements)
+4. [Critical Path](https://github.com/Sparkiee/your_project/wiki/Critical%20Path)
