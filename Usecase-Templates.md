@@ -191,7 +191,70 @@
     </tr>
 </table>
 
-4. The system displays the search results to the user.<br />
+## Manage Tasks
+<table>
+    <tr>
+        <th>Name</th>
+        <td>
+            Manage Tasks
+        </td>
+    </tr>
+    <tr>
+        <th>Brief Description</th>
+        <td>
+            This use case outlines the procedures for managing tasks within a system, including the creation of new
+            tasks,
+            assignment of tasks to team members, and logging of tasks in the database.
+        </td>
+    </tr>
+    <tr>
+        <th>Actors</th>
+        <td>
+            Chairman, Department Head
+        </td>
+    </tr>
+    <tr>
+        <th>Preconditions</th>
+        <td>
+            <li> The actor must be logged into the system with the necessary privileges to manage tasks.</li>
+            <li>Team members to whom tasks might be assigned are registered in the system.</li>
+        </td>
+    </tr>
+    <tr>
+        <th>Basic Flow</th>
+        <td>
+            1. The actor accesses the task management section of the system.<br />
+            2. The system presents options to either create a new task or assign a task to a team member.<br />
+            <li>3. Perform Action:</li>
+            <ul>
+                <li>For Creating a Task:</li>
+                <ol>
+                    <li>Enter details for the new task.
+                    <li>Submit the form to create the task.
+                    <li>The system validates the information and creates a new task.
+                    <li>Confirmation is sent to the actor that the task has been created.
+                </ol>
+                <li>For Assigning a Task:</li>
+                <ol>
+                    <li>Select a task to be assigned from a list of available tasks.</li>
+                    <li>Choose a team member to assign the task to.</li>
+                    <li>Submit the assignment.</li>
+                    <li>The system updates the task with the assigned team member's details.</li>
+                    <li>Confirmation is sent to the actor and assigned team member.</li>
+                </ol>
+                4. The system displays the search results to the user.<br />
+            </ul>
+            </ol>
+        </td>
+    </tr>
+    <tr>
+        <th>Post Conditions</th>
+        <td>
+            The task within the system has been successfully managed according to the chosen action (created, assigned).
+        </td>
+    </tr>
+</table>
+
 ## View Task
 <table>
     <tr>
