@@ -266,18 +266,18 @@
     <tr>
       <th>Preconditions</th>
       <td>
-        1. The user is logged into the CRM system with permissions that allow task viewing.
-        2. The task exists within the CRM system.
+            1. The user is logged into the CRM system with permissions that allow task viewing.
+            2. The task exists within the CRM system.
       </td>
     </tr>
     <tr>
       <th>Basic Flow</th>
       <td>
-        1. The user navigates to the task management area within the CRM system.
-        2. The user selects or searches for a task to view.
-        3. The system retrieves and displays detailed information about the tasks available to the user, including its current status, assignee(s), description, comments, attachments, due dates, and history of changes.
-        4. The user reviews the task details as needed.
-        5. If the user has the appropriate permissions, they may perform additional actions such as editing, assigning, or closing the task.
+            1. The user navigates to the task management area within the CRM system.
+            2. The user selects or searches for a task to view.
+            3. The system retrieves and displays detailed information about the tasks available to the user, including its current status, assignee(s), description, comments, attachments, due dates, and history of changes.
+            4. The user reviews the task details as needed.
+            5. If the user has the appropriate permissions, they may perform additional actions such as editing, assigning, or closing the task.
       </td>
     </tr>
     <tr>
@@ -289,8 +289,8 @@
     <tr>
       <th>Post Conditions</th>
       <td>
-        1. The user has accessed and viewed the task's information.
-        2. The system logs the user's access to the task details for auditing purposes.
+            1. The user has accessed and viewed the task's information.
+            2. The system logs the user's access to the task details for auditing purposes.
       </td>
     </tr>
 </table>
