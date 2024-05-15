@@ -15,7 +15,7 @@
     <tr>
       <th>Actors</th>
       <td>
-        Users (Member, Department Head, Chairman)
+       Member, Department Head
       </td>
     </tr>
     <tr>
