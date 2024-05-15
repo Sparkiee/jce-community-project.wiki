@@ -15,7 +15,7 @@
     <tr>
       <th>Actors</th>
       <td>
-       Member, Department Head
+       Department Head, Chairman, Member
       </td>
     </tr>
     <tr>
@@ -81,7 +81,7 @@
     <tr>
       <th>Actors</th>
       <td>
-        Chairman, Managers/Heads of Department
+        Chairman
       </td>
     </tr>
     <tr>
@@ -156,7 +156,7 @@
     <tr>
       <th>Actors</th>
       <td>
-        Department Head, Chairman, User
+        Chairman, Department Head, Member
       </td>
     </tr>
     <tr>
@@ -282,7 +282,7 @@
     <tr>
       <th>Actors</th>
       <td>
-        Department Head, Chairman, Employees, or any user with task viewing permissions
+        Chairman, Department Head, Member
       </td>
     </tr>
     <tr>
@@ -335,7 +335,7 @@
     </tr>
     <tr>
       <th>Actors</th>
-      <td>Department Head, Chairman, User</td>
+      <td>Chairman, Department Head, Member</td>
     </tr>
     <tr>
       <th>Preconditions</th>
@@ -389,7 +389,7 @@
   </tr>
   <tr>
     <th>Actors</th>
-    <td>Department Head, Chairman, Authorized Personnel</td>
+    <td>Chairman, Department Head</td>
   </tr>
   <tr>
     <th>Preconditions</th>
