@@ -300,3 +300,54 @@
       </td>
     </tr>
 </table>
+
+## Upload File
+<table>
+    <tr>
+      <th>Name</th>
+      <td>Upload File</td>
+    </tr>
+    <tr>
+      <th>Brief Description</th>
+      <td>This use case outlines the steps for users to upload files to a specific task within the CRM system.</td>
+    </tr>
+    <tr>
+      <th>Actors</th>
+      <td>Department Head, Chairman, User</td>
+    </tr>
+    <tr>
+      <th>Preconditions</th>
+      <td>The user is logged into the CRM system and is on the relevant task page.<br>The user has permission to upload files to the task.</td>
+    </tr>
+    <tr>
+      <th>Basic Flow</th>
+      <td>
+        1. The user clicks on the 'Upload File' button or link in the task.<br>
+        2. The system displays a file selection dialog box.<br>
+        3. The user selects the file(s) they wish to upload.<br>
+        4. The user confirms the selection and initiates the upload process.<br>
+        5. The system saves the file to the appropriate cloud storage location and updates the task with a reference to the uploaded file.<br>
+        6. The system confirms successful upload to the user and displays the file as an attachment in the task.
+      </td>
+    </tr>
+    <tr>
+      <th>Alternate Flow</th>
+      <td>
+        If the file type or size does not meet the system's criteria:<br>
+        1. The system displays an error message indicating the issue with the file.<br>
+        2. The user selects a different file that complies with the requirements and tries to upload again.
+      </td>
+    </tr>
+    <tr>
+      <th>Exception Flow</th>
+      <td>
+        If there is an issue with the user's connection or the system during the upload:<br>
+        1. The system displays a message that the upload failed.<br>
+        2. The user is prompted to try the upload again.
+      </td>
+    </tr>
+    <tr>
+      <th>Post Conditions</th>
+      <td>The file has been successfully uploaded to the CRM system and is linked to the appropriate task.</td>
+    </tr>
+</table>
