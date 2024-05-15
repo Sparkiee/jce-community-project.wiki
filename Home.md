@@ -38,8 +38,7 @@ They rely on the CRM system to carry out their duties and tasks within the stude
 - [Yosef Matatov](/JoeMat18)
 
 ## Table of Contents
-1. [Use Case Diagram](/UML%20&%20Requirements.md)
-2. [Usecase Diagram](/UML.md)
-2. [Usecase Template](/Usecase%20Templates.md)
-3. [Requirements](/Requirements.md)
-4. [Critical Path](/Critical%20Path.md)
+1. [Usecase Diagram](./UML.md)
+2. [Usecase Template](./Usecase%20Templates.md)
+3. [Requirements](./Requirements.md)
+4. [Critical Path](./Critical%20Path.md)
