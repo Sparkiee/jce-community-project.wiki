@@ -200,6 +200,7 @@
     </tr>
 </table>
 
+
 ## Manage Tasks
 <table>
     <tr>
@@ -371,4 +372,88 @@
       <th>Post Conditions</th>
       <td>The file has been successfully uploaded to the CRM system and is linked to the appropriate task.</td>
     </tr>
+</table>
+
+## Search for Student
+<table>
+  <tr>
+    <th>Name</th>
+    <td>Search for Student</td>
+  </tr>
+  <tr>
+    <th>Brief Description</th>
+    <td>
+      This use case describes the process by which a user can search for student details using their
+      name or ID card number within the CRM system.
+    </td>
+  </tr>
+  <tr>
+    <th>Actors</th>
+    <td>Department Head, Chairman, Authorized Personnel</td>
+  </tr>
+  <tr>
+    <th>Preconditions</th>
+    <td>
+      <ol>
+        <li>The user must be logged into the system with sufficient privileges.</li>
+        <li>The student information must exist in the linked database.</li>
+      </ol>
+    </td>
+  </tr>
+  <tr>
+    <th>Basic Flow</th>
+    <td>
+      <ol>
+        <li>The user selects the option to search for a student.</li>
+        <li>The user inputs the student's name or ID card number.</li>
+        <li>The system queries the database for the student information.</li>
+        <li>The system displays the search results to the user.</li>
+      </ol>
+    </td>
+  </tr>
+  <tr>
+    <th>Alternate Flow</th>
+    <td>
+      <ul>
+        <li>
+          If the user inputs an incomplete or incorrect name/ID:
+          <ul>
+            <li>
+              The system suggests possible matches or asks the user to refine the search query.
+            </li>
+            <li>The user modifies the search criteria and retries.</li>
+          </ul>
+        </li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <th>Exception Flow</th>
+    <td>
+      <ol>
+        <li>
+          If the student does not exist in the database:
+          <ul>
+            <li>The system displays a message indicating no matching records were found.</li>
+          </ul>
+        </li>
+        <li>
+          If the database is unreachable:
+          <ul>
+            <li>
+              The system displays an error message indicating it cannot retrieve the information
+              now.
+            </li>
+          </ul>
+        </li>
+      </ol>
+    </td>
+  </tr>
+  <tr>
+    <th>Post Conditions</th>
+    <td>
+      The student's information is displayed to the user, or an appropriate message is shown if no
+      matches are found or if there is an error.
+    </td>
+  </tr>
 </table>
