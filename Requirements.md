@@ -7,6 +7,6 @@
 * Members will be able to view tasks that were assigned to them.
 
 ### Non Functional Requirements
-* The user will be notified about getting assigned to a task within 2 seconds after the assignment.
+* The user will be notified about getting assigned to a task within 1 minute after the assignment.
 * The system will contain about 20 active users at a given time (More accounts overall).
-* The user interface requires minimal training for new users. A simple navbar will be split into categories such as ‘Task’, ‘Users’ and 'Search'.
+* The navbar will be split into six categories that will include: ‘Home’, ‘Users’, ‘Tasks‘, ‘Administration‘, ‘Communication‘, and ‘Logout‘.
