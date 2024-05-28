@@ -365,14 +365,18 @@
     <tr>
       <th>Exception Flow</th>
       <td>
-        If there is an issue with the user's connection or the system during the upload:<br>
-        1. The system displays a message that the upload failed.<br>
-        2. The user is prompted to try the upload again.
-      </td>
-      <td>
-        If the file type or size does not meet the system's criteria:<br>
-        1. The system displays an error message indicating the issue with the file.<br>
-        2. The user selects a different file that complies with the requirements and tries to upload again.
+        <ul>
+            <li>
+                If there is an issue with the user's connection or the system during the upload:<br>
+                1. The system displays a message that the upload failed.<br>
+                2. The user is prompted to try the upload again.
+            </li>
+            <li>
+                If the file type or size does not meet the system's criteria:<br>
+                1. The system displays an error message indicating the issue with the file.<br>
+                2. The user selects a different file that complies with the requirements and tries to upload again.
+            </li>
+        </ul>
       </td>
     </tr>
     <tr>
