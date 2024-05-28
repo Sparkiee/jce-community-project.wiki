@@ -45,24 +45,24 @@
       </td>
     </tr>
     <tr>
-      <th>Exception Flow</th>
-      <td>
-        <ul>
-            <li>If the user forgets their password:</li>
-        <ul>
-            <li> The user clicks on the "Forgot Password" button</li>
-            <li> The user is prompted to enter their email address or username to verify their identity</li>
-            <li> The system sends a password reset link to the user's registered email address</li>
-        </ul>
-        <ul>
-            <li> If the user enters incorrect login credentials: </li>
-        <ul>
-            <li> The system displays an error message indicating that the username or password is incorrect.</li>
-            <li> The user is prompted to re-enter the login credentials.</li>
-        </ul>
-      </td>
+        <th>Exception Flow</th>
+        <td>
+            <ul>
+                <li>If the user forgets their password:
+                    <ol>
+                        <li>The user clicks on the "Forgot Password" button</li>
+                        <li>The user is prompted to enter their email address or username to verify their identity</li>
+                        <li>The system sends a password reset link to the user's registered email address</li>
+                    </ol>
+                </li>
+                <li>If the user enters incorrect login credentials:</li>
+                <ol>
+                    <li>The system displays an error message indicating that the username or password is incorrect.</li>
+                    <li>The user is prompted to re-enter the login credentials.</li>
+                </ol>
+            </ul>
+        </td>
     </tr>
-    <tr>
       <th>Post Conditions</th>
       <td>
         The user has gained access to the CRM system and can use its features according to their privileges
