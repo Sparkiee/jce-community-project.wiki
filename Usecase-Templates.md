@@ -37,10 +37,10 @@
       <th>Alternate Flow</th>
       <td>
         <ul>
-        <li> If the user enters incorrect login credentials: </li>
+            <li>The user selects the "Remember Me" option on the login page.</li>
         <ul>
-        <li> The system displays an error message indicating that the username or password is incorrect.</li>
-        <li> The user is prompted to re-enter the login credentials.</li>
+            <li>The system sets a persistent cookie or token on the user's device.</li>
+            <li>On subsequent visits, the system automatically logs in the user without requiring manual entry of credentials.</li>
         </ul>
       </td>
     </tr>
@@ -48,11 +48,17 @@
       <th>Exception Flow</th>
       <td>
         <ul>
-        <li>If the user forgets their password:</li>
+            <li>If the user forgets their password:</li>
         <ul>
-        <li> The user clicks on the "Forgot Password" button</li>
-        <li> The user is prompted to enter their email address or username to verify their identity</li>
-        <li> The system sends a password reset link to the user's registered email address</li>
+            <li> The user clicks on the "Forgot Password" button</li>
+            <li> The user is prompted to enter their email address or username to verify their identity</li>
+            <li> The system sends a password reset link to the user's registered email address</li>
+        </ul>
+        <ul>
+            <li> If the user enters incorrect login credentials: </li>
+        <ul>
+            <li> The system displays an error message indicating that the username or password is incorrect.</li>
+            <li> The user is prompted to re-enter the login credentials.</li>
         </ul>
       </td>
     </tr>
@@ -126,9 +132,9 @@
       </td>
     </tr>
     <tr>
-      <th>Alternate Flow</th>
+      <th>Exception Flow</th>
       <td>
-        If a conflict arises (e.g., ID already exists during addition) or required information is missing or invalid, the system will display an appropriate error message and prompt the user to correct the input
+        If a conflict arises (e.g., ID already exists during addition) or required information is missing or invalid, the system will display an appropriate error message and prompt the user to correct the input.
       </td>
     </tr>
     <tr>
@@ -181,15 +187,13 @@
       </td>
     </tr>
     <tr>
-      <th>Alternate Flow</th>
-      <td>
-        If the recipient user is not found in the directory: The system notifies the sender that the user could not be found.
-      </td>
-    </tr>
     <tr>
       <th>Exception Flow</th>
       <td>
-        If there is an issue with the messaging system (e.g., server error, network issue), the system notifies the sender that the message could not be sent.
+        <ul>
+            <li>If the recipient user is not found in the directory: The system notifies the sender that the user could not be found.</li>
+            <li>If there is an issue with the messaging system (e.g., server error, network issue), the system notifies the sender that the message could not be sent.</li>
+        </ul>
       </td>
     </tr>
     <tr>
@@ -307,7 +311,7 @@
       </td>
     </tr>
     <tr>
-      <th>Alternate Flow</th>
+      <th>Exception Flow</th>
       <td>
         If the task cannot be found the system displays 'No Tasks Available'.
       </td>
@@ -354,11 +358,9 @@
     </tr>
     <tr>
       <th>Alternate Flow</th>
-      <td>
-        If the file type or size does not meet the system's criteria:<br>
-        1. The system displays an error message indicating the issue with the file.<br>
-        2. The user selects a different file that complies with the requirements and tries to upload again.
-      </td>
+        <td>
+            The user can drag and drop the files directly into the designated area for file upload.
+        </td>
     </tr>
     <tr>
       <th>Exception Flow</th>
@@ -366,6 +368,11 @@
         If there is an issue with the user's connection or the system during the upload:<br>
         1. The system displays a message that the upload failed.<br>
         2. The user is prompted to try the upload again.
+      </td>
+      <td>
+        If the file type or size does not meet the system's criteria:<br>
+        1. The system displays an error message indicating the issue with the file.<br>
+        2. The user selects a different file that complies with the requirements and tries to upload again.
       </td>
     </tr>
     <tr>
@@ -409,22 +416,6 @@
         <li>The system queries the database for the student information.</li>
         <li>The system displays the search results to the user.</li>
       </ol>
-    </td>
-  </tr>
-  <tr>
-    <th>Alternate Flow</th>
-    <td>
-      <ul>
-        <li>
-          If the user inputs an incomplete or incorrect name/ID:
-          <ul>
-            <li>
-              The system suggests possible matches or asks the user to refine the search query.
-            </li>
-            <li>The user modifies the search criteria and retries.</li>
-          </ul>
-        </li>
-      </ul>
     </td>
   </tr>
   <tr>
