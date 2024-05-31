@@ -1,1 +1,1 @@
-![class diagram noa](https://github.com/Sparkiee/jce-community-project/assets/16758252/63243fb3-edea-415a-9e8e-506d0094771a)
+![Design](https://github.com/Sparkiee/jce-community-project/assets/145905613/04f3a0fc-c8c8-452a-9c09-d396042ddae2)
