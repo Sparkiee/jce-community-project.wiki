@@ -1,1 +1,1 @@
-![architecture](https://github.com/Sparkiee/jce-community-project/assets/102366785/cc61846d-e99c-4846-80cd-09a2d6869100)
+![Architecture](https://github.com/Sparkiee/jce-community-project/assets/145905613/9cb7b63a-7360-4ab4-b502-f55a1b03cb3e)
