@@ -1,3 +1,4 @@
+#test1
 <table>
     <tr>
         <th>Test ID</th>
@@ -8,16 +9,6 @@
         <th>Expected Results</th>
         <th>Actual results</th>
         <th>Pass / Fail</th>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
     </tr>
     <tr>
         <td></td>
