@@ -9,6 +9,6 @@
 <tr>
 <td>Reservee Duty (מילואים)</td>
 <td><span style="color: red; font-weight: bold">HIGH</span></td>
-<td>Split each task into small assignments so anyone can pick it up with feeling a work overload</td>
+<td>Split each task into small assignments so anyone can pick it up without feeling a work overload</td>
 </tr>
 </table>
