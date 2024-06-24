@@ -1,5 +1,3 @@
-# Risk Assessment
-
 <table>
   <tr>
     <th>Risk Description</th>
