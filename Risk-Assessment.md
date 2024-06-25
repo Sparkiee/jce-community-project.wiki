@@ -24,4 +24,11 @@
     <td><span style="color: green; font-weight: bold">LOW</span></td>
     <td>We need to agree on a consistent theme and design throughout the project.</td>
   </tr>
+ <tr>
+    <td>Work distribution</td>
+    <td><span style="color: red; font-weight: bold">LOW-MEDIUM</span></td>
+    <td>
+ We need to be more clear about the work distribution to aviod conflicts and misunderstandings.
+    </td>
+  </tr>
 </table>
