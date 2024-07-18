@@ -21,7 +21,7 @@ Insert the email which has registered to the system, follow the instructions ins
 Feel your details in the form, once form has been submitted follow instructions in your email to verify your address, once it's been done you can log into the system
 
 ## Navbar
-![](https://i.imgur.com/qQXeveZ.png)
+![](https://i.imgur.com/WyqHs0g.png)
 1. Clicking on this, will forward you to the home-page from any page within the system
 2. Clicking on this, will forward you to the tasks page, where you can see a list of all the tasks within the system
 3. Clicking on this, will forward you to the events page, where you can see a list of all the events within the system
