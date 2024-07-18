@@ -22,17 +22,21 @@ Feel your details in the form, once form has been submitted follow instructions 
 
 ## Navbar
 ![](https://i.imgur.com/WyqHs0g.png)
-1. Clicking on this, will forward you to the home-page from any page within the system
-2. Clicking on this, will forward you to the tasks page, where you can see a list of all the tasks within the system
-3. Clicking on this, will forward you to the events page, where you can see a list of all the events within the system
-4. Clicking on this, will forward you to a sum page of different statics related to the system
-5. Clicking on this, will forward you to a list of all users within the system and management options (access, permissions, information)
-6. Clicking on this, will forward you to a department management list, you will be able to create, edit and delete departments there
-7. Search for users (by name) within the system to go to their profile
-8. 
+(בצהוב - אפשרויות לאדמין ובעלי הרשאות בלבד)
+1. מעבר לעמוד הראשי
+2. מעבר לעמוד משימות
+3. מעבר לעמוד אירועים
+4. מעבר לעמוד סטטיסטיקות, צפיה בסטטיסטיקות רלוונטיות למערכת
+5. מעבר לעמוד ניהול משתמשים (עריכת פרטים, ניהול הרשאות וגישות)
+6. עמוד לניהול מחלקות (עריכת, מחיקה, יצירה)
+7. חיפוש משתמשים במערכת לפי שם ומעבר לפרופיל
+8. פתיחת צאט להתכתבות עם חברים פעילים בארגון
+9. התראות על עדכונים חדשים מהמערכת
+10. מעבר לפרופיל אישי
+11. התנתקות מהמערכת
 
 ## משימות
-![](https://i.imgur.com/9dl7XyB.png)
+![](https://i.imgur.com/TcM9pBd.png)
 1. כפתור להוספת משימה חדשה
 2. עריכת פרטים למשימה קיימת
 3. מחיקת משימה קיימת
