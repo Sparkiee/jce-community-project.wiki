@@ -1,7 +1,3 @@
-### System Documentation
-
-***
-
 ## מסך כניסה
 ![](https://i.imgur.com/AslHvfe.png)
 
